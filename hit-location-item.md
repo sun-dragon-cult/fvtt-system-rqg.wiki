@@ -1,1 +1,1 @@
-The system comes with hit location for humans (see compendium `Human Hitlocations`). 
+The base system comes with hit locations for humans (see compendium `Human Hitlocations`). 

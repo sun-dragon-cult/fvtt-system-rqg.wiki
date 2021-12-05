@@ -14,7 +14,7 @@ The compendium "Runes (Player Character)" contains all the runes from the RQG ch
 to the actor in the same way as the hitlocations.
 
 ### 3) Add Skills
-There are 2 compendiums for skills, "Skills - Basic" are the skills everyone has a base chance in. Drag those 
+There are 2 compendiums for skills, "Skills - Basic" are the skills everyone has a base chance in. Drag all of those 
 skills to the character.
 
 The other compendium "Skills - Profession" contain skills that you have to learn before you can do them. 

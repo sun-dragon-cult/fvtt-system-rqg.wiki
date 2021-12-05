@@ -1,1 +1,1 @@
-[Creating an actor](xxx)
+[Creating an actor](creating-an-actor-from-scratch)

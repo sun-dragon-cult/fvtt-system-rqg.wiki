@@ -40,7 +40,7 @@ Again create a Passion item - or use the provided demo Passion and drag it to th
 ### 8) Wear Armor
 Armor is it's own item type så create an item, choose what hit locations that armor should protect and drag the armor item
 to the character sheet. To actually be protected you need to equip the armor on the gear tab. The equipped icon should look 
-like this <img src="./../src/assets/images/equipped/equipped.svg" height="18">
+like this <img src="https://github.com/sun-dragon-cult/fvtt-system-rqg/blob/master/src/assets/images/equipped/equipped.svg" height="18">
 
 ### 9) Get a weapon
 Creating a weapon involves deciding if it can be used one handed, two handed, or a as a missile weapon.

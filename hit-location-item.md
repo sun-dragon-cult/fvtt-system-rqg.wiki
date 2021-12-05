@@ -1,0 +1,1 @@
+The system comes with hit location for humans (see compendium `Human Hitlocations`). 

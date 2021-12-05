@@ -1,1 +1,1 @@
-The base system comes with the Runes that are presented on the character sheet, see compandium `Runes (Player Character)`.
+The base system comes with the Runes that are presented on the character sheet, see compendium `Runes (Player Character)`.

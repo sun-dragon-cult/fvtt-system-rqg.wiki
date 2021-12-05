@@ -58,4 +58,4 @@ the bow will shoot. The quantity on the projectile (arrow) will be decreased whe
 ### 10) Get wealthy
 There are three types of gear items in the Demo compendium, one "coins" item that will show up in the currency table on the
 gear tab, and one food rations item that will show up in the consumable table. There is also a gear item that can contain other 
-items. The that is handled is with the [location](./location.md) system.
+items. The that is handled is with the [location](location-system-(container-items)) system.

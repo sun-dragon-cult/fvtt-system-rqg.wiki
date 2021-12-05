@@ -1,5 +1,5 @@
-<img src="https://github.com/sun-dragon-cult/fvtt-system-rqg/blob/master/src/assets/runes/fire_sky.svg" height="100px">
-<img src="https://github.com/sun-dragon-cult/fvtt-system-rqg/blob/master/src/assets/runes/beast.svg" height="100px">
+<img src="https://github.com/sun-dragon-cult/fvtt-system-rqg/blob/master/src/assets/runes/fire_sky.svg" height="70px">
+<img src="https://github.com/sun-dragon-cult/fvtt-system-rqg/blob/master/src/assets/runes/beast.svg" height="70px">
 
 # RQG Foundry System
 

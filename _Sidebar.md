@@ -27,6 +27,7 @@
 * [Runes](runes-tab)
 * [Spirit Magic](spirit-magic-tab)
 * [Rune Magic](rune-magic-tab)
+* [Sorcery (still alpha level)](sorcery-tab)
 * [Skills](skills-tab)
 * [Gear](gear-tab)
   * [Location (containers)](location)

@@ -1,7 +1,7 @@
 # Creating an Adventurer 
 *or NPC, Monster or Ghost, etc*
 
-A newly created actor contains very little, and tabs that have no corresponding items are not shown on the character sheet. 
+A newly created actor contains very little, and tabs that have no corresponding items are not shown on the character sheet (making it look very empty). 
 To make a player character please follow these steps. To see how an actor can look you can also have a peek at the 
 "Demo Adventurer" and the companion "Demo Spirit".
 

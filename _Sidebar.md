@@ -8,7 +8,7 @@
 * [Installing](Installing)
 * [Creating an actor](creating-an-actor-from-scratch)
 
-## Foundry Items
+### Foundry Items
 
 * [Hit Location](hit-location-item)
 * [Rune](rune-item)
@@ -29,6 +29,8 @@
 * [Rune Magic](rune-magic-tab)
 * [Skills](skills-tab)
 * [Gear](gear-tab)
+  * [Location (containers)](location)
+  * [Encumbrance / Equipped Status](encumbrance)
 * [Passions](passions-tab)
 * [Background](background-tab)
 

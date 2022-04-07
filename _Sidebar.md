@@ -35,3 +35,7 @@
 * [Passions](passions-tab)
 * [Background](background-tab)
 
+### API
+
+* [Rqid] RQG System ID (rqid)
+* [NameGenerator] Name Generator

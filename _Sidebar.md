@@ -37,5 +37,5 @@
 
 ### API
 
-* [Rqid] RQG System ID (rqid)
-* [NameGenerator] Name Generator
+* [RQG System ID (rqid)](rqid)
+* [Name Generator](name-generator)

@@ -15,28 +15,20 @@ The compendium "Runes (Player Character)" contains all the runes from the RQG ch
 to the actor in the same way as the hitlocations.
 
 ### 3) Learn Skills
-There are 2 compendiums for skills, "Skills - Basic" are the skills everyone has a base chance in. Drag all of those 
-skills to the character. (see the tip above about importing the compendium to the world to be able to drag an entire folder of skills to the actor at once)
-
-The other compendium "Skills - Profession" contain skills that you have to learn before you can do them. 
-Drag just the specific skills your adventurer should have to the character sheet.
+The compendium "Skills | en" contain most skills. Drag all (or a subset) of those 
+skills to the character. (see the tip above about importing the compendium to the world to be able to drag an entire folder of skills to the actor at once).
 
 ### 4) Join a cult
-To let the adventurer join a cult you first need to create a cult item for the desired cult. There is a demo 
-cult provided in the "Demo" compendium though if you just want to try this out. Joining a cult is as easy as 
-dragging the cult to the character sheet.
+There is a set of cults predifined - just look in the compendium "Cults | en" and drag the cult of your choice to let the adventurer join a cult.
 
 ### 5) Learn a Rune Magic Spell
-Once you have joined a cult you can start learning Rune Magic Spells connected to that cult. Again you need
-to create the Rune Magic Spell items, or if you just want to try it out, there is a demo Rune Magic Spell in 
-the "demo" compendium.
+Again there is a compendium  with Rune Magic spells that you can drag to the actor.
 
 ### 6) Learn a Spirit Magic Spell
-You might already guess how to do this... Create a Spirit Magic Spell Item (or use the provided demo Spirit Magic
-Spell) and drag it to the character sheet.
+You might already guess how to do this... Look for the "Spirit Magic Spells" compendium and drag the ones you want to the actor.
 
 ### 7) Gain a passion
-Again create a Passion item - or use the provided demo Passion and drag it to the character sheet.
+Create a Passion item - or use one of the provided Passions in the "Passions | en" compendium and drag it to the character sheet.
 
 ### 8) Wear Armor
 Armor is it's own item type så create an item, choose what hit locations that armor should protect and drag the armor item

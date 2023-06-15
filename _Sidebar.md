@@ -39,3 +39,7 @@
 
 * [RQG System ID (rqid)](rqid)
 * [Name Generator](name-generator)
+
+### Release Notes
+
+* [2.2.0 🏷 2023-06-14](v2.2.0)

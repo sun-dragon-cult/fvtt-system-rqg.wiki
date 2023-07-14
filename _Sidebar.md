@@ -40,6 +40,7 @@
 
 * [RQG System ID (rqid)](rqid)
 * [Name Generator](name-generator)
+* [Migrate](migrate-api)
 
 ### Release Notes
 

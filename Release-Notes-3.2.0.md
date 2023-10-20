@@ -12,9 +12,9 @@ The damage listed in the Weapons & Equipment books are expressed in the same way
 
 There is a migration included that should update all existing damage strings.
 
-![](https://github.com/sun-dragon-cult/fvtt-system-rqg/blob/master/docs/wiki-media/v3.1.0/sr-buttons.png)
+![](https://github.com/sun-dragon-cult/fvtt-system-rqg/blob/master/docs/wiki-media/v3.2.0/weapon-db.png)
 
-## make runes translatable by using rqid for linking – [Issue #270](https://github.com/sun-dragon-cult/fvtt-system-rqg/issues/270)
+## Make runes translatable by using rqid for linking – [Issue #270](https://github.com/sun-dragon-cult/fvtt-system-rqg/issues/270)
 Previous versions used the name of rune items for linking to them, with this change the rqid of the runes are used instead. This
 should make it possible to translate the name of the runes. 
 
@@ -23,7 +23,7 @@ The links that were changed was; opposing & minor runes links in the rune item, 
 There are migrations for all the item changes needed for this.
 
 
-## improvements to the rqid editor – [Issue #457](https://github.com/sun-dragon-cult/fvtt-system-rqg/issues/457) and [Issue #642](https://github.com/sun-dragon-cult/fvtt-system-rqg/issues/642)
+## Improvements to the rqid editor – [Issue #457](https://github.com/sun-dragon-cult/fvtt-system-rqg/issues/457) and [Issue #642](https://github.com/sun-dragon-cult/fvtt-system-rqg/issues/642)
 
 The Rqid editor field for the id now autofills the part of the id that fully depends on the document type. It also handles setting
 language and priority better when creating a new rqid. You will get default values for that when you set a rqid.
@@ -31,9 +31,9 @@ language and priority better when creating a new rqid. You will get default valu
 The info display, as well as the list of other items with the same rqid now has an improved display of what folder the document is 
 located in.
 
-![](https://github.com/sun-dragon-cult/fvtt-system-rqg/blob/master/docs/wiki-media/v3.1.0/sr-buttons.png)
+![](https://github.com/sun-dragon-cult/fvtt-system-rqg/blob/master/docs/wiki-media/v3.2.0/rqid-editor.png)
 
-## hide Opposing / Minor rune settings depending on runeType on Rune Item Sheet – [Issue #269](https://github.com/sun-dragon-cult/fvtt-system-rqg/issues/269)
+## Hide Opposing / Minor rune settings depending on runeType on Rune Item Sheet – [Issue #269](https://github.com/sun-dragon-cult/fvtt-system-rqg/issues/269)
 The settings for opposing and minor runes in the rune item sheet are now only shown when they are relevant according to the type of the rune.
 
 
@@ -42,10 +42,10 @@ The settings for opposing and minor runes in the rune item sheet are now only sh
 
 ## Bug fixes
 
-- name of special damage in chat damage roll is impale even for slash damage – [Issue #629](https://github.com/sun-dragon-cult/fvtt-system-rqg/issues/629)
-- actor without POW / MP is shown as unconscious and also show MP input field – [Issue #631](https://github.com/sun-dragon-cult/fvtt-system-rqg/issues/631)
-- null exception if hit location lacks rqid flag "id" when dragged to actorSheet
-- combat panel SR button is not right aligned for natural weapons
+- Name of special damage in chat damage roll is impale even for slash damage – [Issue #629](https://github.com/sun-dragon-cult/fvtt-system-rqg/issues/629)
+- Actor without POW / MP is shown as unconscious and also show MP input field – [Issue #631](https://github.com/sun-dragon-cult/fvtt-system-rqg/issues/631)
+- Null exception if hit location lacks rqid flag "id" when dragged to actorSheet
+- Combat panel SR button is not right aligned for natural weapons
 
 
 

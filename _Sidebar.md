@@ -42,6 +42,10 @@
 * [Name Generator](name-generator)
 * [Migrate](migrate-api)
 
+### Addons
+
+* [3<sup>rd</sup> party modules](3rd-party-modules)
+
 ### Release Notes
 
 * [2.2.0 🏷 2023-06-14](v2.2.0)

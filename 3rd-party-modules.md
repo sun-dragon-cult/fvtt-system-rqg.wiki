@@ -7,7 +7,7 @@ RQG does not require any modules (except for the RQG wiki module), but it is a g
 
 ## Should have integration
 - [ ] [Token Action HUD](https://foundryvtt.com/packages/token-action-hud-core) should be added as a separate integration module.
-- [ ] [Simple Calendar](https://foundryvtt.com/packages/foundryvtt-simple-calendar) waiting for update, supply two implementations in the mean time. Either modeling Glorantha seasons as months (months will get the correct length) or weeks as months (days will get the correct name). Should be separate integration module.
+- [ ] [Simple Calendar](https://foundryvtt.com/packages/foundryvtt-simple-calendar) waiting for update, supply two implementations in the mean time? Either modeling Glorantha seasons as simple calendar months (glorantha seasons will get the correct length, but week names do not work) or modeling Gloranthan weeks as simple calendar months with simple calendar seasons modeling glorantha seasons (week names work, but the month view only shows a week). Should be separate integration module.
 
 ## Should just work
 - [x] [Dice So Nice](https://foundryvtt.com/packages/dice-so-nice)

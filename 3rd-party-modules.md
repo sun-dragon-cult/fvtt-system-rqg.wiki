@@ -16,4 +16,4 @@ RQG does not require any modules (except for the RQG wiki module), but it is a g
 - [x] [Dice Tray](https://foundryvtt.com/packages/dice-calculator)
 
 ## Does not work
-- [ ] ???
+- ???

@@ -1,3 +1,1 @@
-The base system comes with hit locations for humans (see compendium `Human Hitlocations`). 
-
-If you drag a hit location to an actor it will end up in the [Combat Tab](combat-tab).
+The wiki module contains compendiums with hit locations for most body types including humanoids (see folder `Wiki RuneQuest Glorantha / Hit Locations`). If you drag a hit location to an actor it will end up in the [Combat Tab](combat-tab).

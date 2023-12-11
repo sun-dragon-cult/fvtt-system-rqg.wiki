@@ -1,6 +1,1 @@
-RuneQuest Glorantha Foundry VTT system wiki
-
-
-Most things are items and needs to be added to an actor. There are a couple of compendiums supplied with the system like runes and skills to make it easier to build a character. There is only one actor type since that can handle everything from humans to spirits & dinosaurs.
-
-There is also a demo actor and some demo items provided for learning the system. For more detail see [Creating a new actor](Creating-an-actor-from-Scratch)
+The RuneQuest Glorantha Foundry VTT system documentation is available at https://sun-dragon-cult.github.io/
